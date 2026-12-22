@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  AXOLA Media Player (AMP) - MSIX manifest template for the Microsoft Store.
+
+  Before you submit to the Store, replace the Identity values below with the
+  values from Partner Center > your app > Product management > Product identity:
+    {{IDENTITY_NAME}}           e.g. 12345AxolaInnovative.AXOLA
+    {{PUBLISHER}}               e.g. CN=12345678-1234-1234-1234-1234567890AB
+    {{PUBLISHER_DISPLAY_NAME}}  e.g. Axola Innovative
+    {{DISPLAY_NAME}}            the reserved app name, e.g. AXOLA Media Player
+  The build-store-package.ps1 script fills these values in.
+-->
+<Package
+  xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+  IgnorableNamespaces="uap rescap">
+
+  <Identity
+    Name="{{IDENTITY_NAME}}"
+    Publisher="{{PUBLISHER}}"
+    Version="{{VERSION}}"
+    ProcessorArchitecture="x64" />
+
+  <Properties>
+    <DisplayName>{{DISPLAY_NAME}}</DisplayName>
+    <PublisherDisplayName>{{PUBLISHER_DISPLAY_NAME}}</PublisherDisplayName>
+    <Logo>Assets\Store\StoreLogo.png</Logo>
+    <Description>AXOLA Media Player (AMP) - a free, private, offline media player for Windows with a clean dot-matrix look.</Description>
+  </Properties>
+
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.17763.0" MaxVersionTested="10.0.22621.0" />
+  </Dependencies>
+
+  <Resources>
+    <Resource Language="en-us" />
+  </Resources>
+
+  <Applications>
+    <Application Id="AXOLA" Executable="AXOLA.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements
+        DisplayName="{{DISPLAY_NAME}}"
+        Description="Free, private, offline media player for Windows."
+        BackgroundColor="#0B0B0B"
+        Square150x150Logo="Assets\Store\Square150x150Logo.png"
+        Square44x44Logo="Assets\Store\Square44x44Logo.png">
+        <uap:DefaultTile
+          Wide310x150Logo="Assets\Store\Wide310x150Logo.png"
+          Square310x310Logo="Assets\Store\Square310x310Logo.png"
+          ShortName="AXOLA" />
+      </uap:VisualElements>
+    </Application>
+  </Applications>
+
+  <Capabilities>
+    <rescap:Capability Name="runFullTrust" />
+  </Capabilities>
+</Package>

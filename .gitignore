@@ -1,0 +1,27 @@
+# Build output
+bin/
+obj/
+dist/
+publish/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+*.user
+*.suo
+*.userprefs
+*.DotSettings.user
+
+# Test and tool output
+.playwright-mcp/
+TestResults/
+*.log
+
+# Local store build files
+store/payload/
+store/tmp-test/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store

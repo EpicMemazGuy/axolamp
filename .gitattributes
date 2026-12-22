@@ -1,0 +1,15 @@
+# Normalize line endings
+* text=auto
+
+# Windows scripts and project files keep CRLF
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Binary assets
+*.png binary
+*.ico binary
+*.ttf binary
+*.exe binary
+*.dll binary
+*.msix binary

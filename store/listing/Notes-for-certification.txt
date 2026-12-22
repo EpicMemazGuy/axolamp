@@ -1,0 +1,27 @@
+AXOLA Media Player (AMP) - notes for testers
+
+WHAT IT IS
+- Free, offline media player for local audio and video files. It uses the VLC engine (LibVLC 3.0.24), bundled in the package.
+- No account, sign-in, test credentials, ads or purchases. No network connections.
+
+HOW TO TEST
+1. Start AXOLA Media Player from the Start menu. The window opens empty.
+2. Click "Open media" (or press O) and pick any local audio or video file. You can also drag a file or folder onto the window, or use "Open folder".
+3. Any file on the test PC works. Common formats: MP4, MKV, AVI, MOV, WebM, MP3, FLAC, WAV, OGG, M4A.
+4. Keys: Space play/pause, F fullscreen, M mute, Left/Right seek, Up/Down volume, N/P next/previous.
+
+FEATURES (load a file first)
+- Control center: press T. It has audio and subtitle tracks, subtitle style and delay, equalizer, A-B loop, sleep timer, chapters, snapshot, mini player, shortcut sheet, jump to time (J) and media info.
+- Chapters need a file with chapters. Subtitles need an .srt or .vtt file, or embedded subtitles.
+- Snapshot (video only): in the control center. Saves a PNG to Pictures\AXOLA Snapshots.
+- Theme and accent: button at the bottom left. Dark is the default.
+- Queue: add files, drag to reorder, save as M3U, load M3U/M3U8 playlists.
+
+SYSTEM NOTES
+- All data stays on the device in the package's local folder (settings, recent files, resume positions, short error log). Nothing is sent.
+- No drivers, background services or admin rights. Full trust (runFullTrust) because it is a desktop WPF app with native VLC libraries.
+- x64 only. Windows 10 version 1809 (build 17763) or later.
+- VLC loads on first play and is released 30 seconds after playback stops.
+
+LIMITS
+- Local files only. Network streams and URLs are not supported.

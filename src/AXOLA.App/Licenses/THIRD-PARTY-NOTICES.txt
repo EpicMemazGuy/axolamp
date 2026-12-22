@@ -1,0 +1,42 @@
+AXOLA Media Player (AMP) - Third-party notices
+================================================
+
+AXOLA application code
+----------------------
+Copyright (c) 2026 AXOLA Media Player contributors.
+Licensed under the MIT License. See LICENSE-MIT-AXOLA.txt.
+
+LibVLCSharp 0.1.3
+-----------------
+Copyright (c) VideoLAN and LibVLCSharp contributors.
+Licensed under the GNU Lesser General Public License, version 2.1 or later.
+Source: https://code.videolan.org/videolan/LibVLCSharp
+The AXOLA project uses a copy of LibVLCSharp 0.1.3, retargeted to .NET 8 for
+Windows x64. See LICENSE-LibVLCSharp.txt.
+
+VLC media player / LibVLC native libraries (VideoLAN.LibVLC.Windows 3.0.24)
+---------------------------------------------------------------------------
+Copyright (c) VideoLAN and VLC contributors.
+VLC is free software, licensed under the GNU General Public License version 2
+or later, with parts under the GNU Lesser General Public License version 2.1
+or later. See LICENSE-VLC.txt and AUTHORS-VLC.txt.
+Source: https://www.videolan.org/vlc/
+
+Geist and Geist Mono typefaces
+------------------------------
+Copyright (c) The Geist Project Authors (https://github.com/vercel/geist-font).
+Licensed under the SIL Open Font License, Version 1.1.
+See OFL-Geist.txt.
+
+Microsoft .NET 8 and WPF
+------------------------
+The self-contained release includes Microsoft .NET runtime files.
+Copyright (c) Microsoft Corporation. Licensed under the MIT License.
+See https://github.com/dotnet/runtime/blob/main/LICENSE.TXT
+
+Nothing OS
+----------
+AXOLA is an independent app. It is not made by, endorsed by, or connected to
+Nothing Technology Limited. "Nothing" and "Nothing OS" are trademarks of their
+owner. AXOLA copies only a general dark, dot-matrix-inspired visual style and
+uses no Nothing proprietary fonts, logos, or system files.
