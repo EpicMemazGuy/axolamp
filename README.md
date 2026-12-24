@@ -14,7 +14,7 @@ AXOLA is a free, open, native Windows media player with a Nothing OS 5.0-inspire
 
 ## Get AXOLA
 
-- **Microsoft Store:** [Axola Media Player](https://apps.microsoft.com/detail/9PCXNGN63QGW) (x64 MSIX; submitted and in certification).
+- **Microsoft Store:** [Axola Media Player](https://apps.microsoft.com/detail/9PCXNGN63QGW) (x64 MSIX).
 - **From source:** build the self-contained folder (see [Build from source](#build-from-source)), then start `dist\AXOLA-win-x64\AXOLA.exe`. It bundles .NET 8 and VLC, needs no installation or admin rights, and requires 64-bit Windows 10 or 11.
 
 You can pass files or folders on the command line, drag files/folders onto the window, or use **Open media** / **Open folder**.
